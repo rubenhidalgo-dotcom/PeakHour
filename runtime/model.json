@@ -1,0 +1,36 @@
+{
+  "model_sha256": "29da4bc93ef0b47124251d9b69a65e4b30931fbad2e2569a05767f1bc05693ed",
+  "feature_order": [
+    "hour",
+    "weekday",
+    "month",
+    "day_of_year",
+    "weekend",
+    "site_329",
+    "site_330",
+    "site_331",
+    "temperature_c",
+    "weather_clear",
+    "weather_partly-cloudy",
+    "weather_cloudy",
+    "weather_rain",
+    "weather_snow",
+    "weather_fog",
+    "weather_wind",
+    "is_school_vacation",
+    "is_public_holiday",
+    "observance_Berchtoldstag",
+    "observance_Knabenschiessen",
+    "observance_Sechsel\u00e4uten"
+  ],
+  "sklearn_version": "1.8.0",
+  "store_scale": 125.41187129255115,
+  "config": {
+    "model": "mlp_a366510c3fef",
+    "scenario_issue_date": "2025-04-03",
+    "website_issue_date": "2026-11-23",
+    "street_elasticity": 0.5,
+    "street_ratio_floor": 0.4,
+    "street_ratio_ceiling": 2.0
+  }
+}

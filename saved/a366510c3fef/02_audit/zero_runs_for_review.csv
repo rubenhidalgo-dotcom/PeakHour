@@ -1,0 +1,21 @@
+location_id,location_name,start_local,end_local,hours,valid_targets_retained,action
+329,Bahnhofstrasse (Mitte),2022-09-12 01:00:00+02:00,2022-09-12 10:00:00+02:00,10,10,review_only_no_automatic_exclusion
+329,Bahnhofstrasse (Mitte),2022-10-14 03:00:00+02:00,2022-10-14 10:00:00+02:00,8,8,review_only_no_automatic_exclusion
+329,Bahnhofstrasse (Mitte),2022-12-22 06:00:00+01:00,2022-12-23 10:00:00+01:00,29,29,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2022-03-26 02:00:00+01:00,2022-03-28 10:00:00+02:00,56,56,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2022-09-10 14:00:00+02:00,2022-09-12 10:00:00+02:00,45,45,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2023-01-13 11:00:00+01:00,2023-01-14 21:00:00+01:00,35,35,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2023-11-17 10:00:00+01:00,2023-11-18 20:00:00+01:00,35,35,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2024-02-27 07:00:00+01:00,2024-02-27 16:00:00+01:00,10,10,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2024-08-22 03:00:00+02:00,2024-08-22 12:00:00+02:00,10,10,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2024-10-02 11:00:00+02:00,2024-10-02 20:00:00+02:00,10,10,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2025-11-06 13:00:00+01:00,2025-11-06 22:00:00+01:00,10,10,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2026-05-02 05:00:00+02:00,2026-05-04 03:00:00+02:00,47,47,review_only_no_automatic_exclusion
+330,Bahnhofstrasse (Süd),2026-10-02 03:00:00+02:00,2026-10-02 15:00:00+02:00,13,13,review_only_no_automatic_exclusion
+331,Bahnhofstrasse (Nord),2022-06-20 09:00:00+02:00,2022-06-21 13:00:00+02:00,29,29,review_only_no_automatic_exclusion
+331,Bahnhofstrasse (Nord),2022-12-13 18:00:00+01:00,2022-12-14 18:00:00+01:00,25,0,review_only_no_automatic_exclusion
+331,Bahnhofstrasse (Nord),2022-12-14 20:00:00+01:00,2022-12-15 17:00:00+01:00,22,0,review_only_no_automatic_exclusion
+331,Bahnhofstrasse (Nord),2022-12-15 19:00:00+01:00,2022-12-17 08:00:00+01:00,38,0,review_only_no_automatic_exclusion
+331,Bahnhofstrasse (Nord),2022-12-17 10:00:00+01:00,2022-12-18 07:00:00+01:00,22,0,review_only_no_automatic_exclusion
+331,Bahnhofstrasse (Nord),2022-12-18 09:00:00+01:00,2022-12-19 06:00:00+01:00,22,0,review_only_no_automatic_exclusion
+670,Lintheschergasse,2025-01-05 05:00:00+01:00,2025-01-07 03:00:00+01:00,47,47,review_only_no_automatic_exclusion

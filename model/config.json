@@ -1,0 +1,7 @@
+{
+  "scenario_issue_date": "2025-04-03",
+  "website_issue_date": "2026-11-23",
+  "street_elasticity": 0.5,
+  "street_ratio_floor": 0.4,
+  "street_ratio_ceiling": 2.0
+}

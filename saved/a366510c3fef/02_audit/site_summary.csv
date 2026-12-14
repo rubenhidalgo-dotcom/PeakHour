@@ -1,0 +1,5 @@
+location_id,location_name,hours,missing_hours,missing_provenance,conflicting_keys,unverified,outage_window_hours,measured_in_outage_window,valid_targets,eligible_model_targets,zero_run_review_hours,missing_weather
+329,Bahnhofstrasse (Mitte),43931,0,0,0,11,0,0,43920,40199,47,0
+330,Bahnhofstrasse (Süd),43931,0,13,0,11,0,0,43907,40186,271,0
+331,Bahnhofstrasse (Nord),43931,0,6405,0,11,7296,952,36563,32842,158,0
+670,Lintheschergasse,43931,0,21529,0,11,0,0,22391,0,47,0

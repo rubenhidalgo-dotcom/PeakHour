@@ -1,0 +1,3 @@
+location_id,start_date,end_date,evidence,source
+331,2022-09-14,2022-12-23,City: missing Nord measurements; date-only boundaries,https://data.stadt-zuerich.ch/dataset/hystreet_fussgaengerfrequenzen
+331,2023-03-03,2023-09-21,City: missing Nord measurements due to construction; date-only boundaries,https://data.stadt-zuerich.ch/dataset/hystreet_fussgaengerfrequenzen

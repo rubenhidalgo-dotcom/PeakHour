@@ -1,0 +1,13 @@
+{
+  "interpreter": "/Users/rubenhidalgo/Developer/Machine Learning/.venv/bin/python",
+  "python": "3.12.14",
+  "platform": "macOS-12.7.6-x86_64-i386-64bit",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5",
+    "python-dateutil": "4.0.0"
+  }
+}
